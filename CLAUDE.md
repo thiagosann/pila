@@ -20,3 +20,5 @@ PILA junta fotos de documentos em PDF, sem limite de quantidade (o iLovePDF limi
 
 ## Em PT-BR
 Telas, mensagens e comentários em português do Brasil.
+
+@../bravo-contexto/CLAUDE.md
